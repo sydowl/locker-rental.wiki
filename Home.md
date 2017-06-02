@@ -1,4 +1,4 @@
-Welcome to the locker-rental wiki!
+### Welcome to the locker-rental wiki!
 
 This is what the index.html page looks like with the database back-end: 
 
