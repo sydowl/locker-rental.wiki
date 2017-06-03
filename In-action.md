@@ -6,7 +6,7 @@ After clicking 'Assign Locker', the claimed locker is grayed-out. Staff asked me
 
 Here's what the locker administration page looks like:
 
-<imge src="https://github.com/sydowl/locker-rental/blob/master/wiki-images/combolockeradmin.png" alt="combo locker admin">
+<img src="https://github.com/sydowl/locker-rental/blob/master/wiki-images/combolockeradmin.png" alt="combo locker admin" />
 
 This page is used to view locker reservation information, mark a locker as unavailable in the case that it is damaged, change combinations, or clear all reservation information.
 
